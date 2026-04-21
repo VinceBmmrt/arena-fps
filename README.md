@@ -2,18 +2,20 @@
 
 A first-person shooter built entirely in vanilla HTML/CSS/JavaScript, no libraries, no build tools.
 
+[![Play Now](https://img.shields.io/badge/PLAY-NOW-green)](https://arena-fps-drab.vercel.app/)
+
 ## How to run
 
 Just double-click **index.html** — it opens directly in your browser. No server, no install, nothing.
 
 ## Controls
 
-| Key | Action |
-|-----|--------|
+| Key   | Action                  |
+| ----- | ----------------------- |
 | ↑ / ↓ | Move forward / backward |
-| ← / → | Turn left / right |
-| SPACE | Shoot |
-| R | Restart after death |
+| ← / → | Turn left / right       |
+| SPACE | Shoot                   |
+| R     | Restart after death     |
 
 Walk over the yellow **⬡** ammo crates to pick up rounds. Your gun auto-reloads when empty.
 
