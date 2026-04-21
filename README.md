@@ -2,7 +2,8 @@
 
 A first-person shooter built entirely in vanilla HTML/CSS/JavaScript, no libraries, no build tools.
 
-[![Play Now](https://img.shields.io/badge/PLAY-NOW-green)](https://arena-fps-drab.vercel.app/)
+## 🎮 Play Now
+👉 [Click here to launch Arena FPS](https://arena-fps-drab.vercel.app/)
 
 ## How to run
 
