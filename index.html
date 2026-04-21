@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=640" />
+    <title>Arena Deathmatch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <!--
+    Script loading order matters — each file depends on the ones above it:
+
+    1. config.js    — constants used everywhere
+    2. map.js       — map data + collision / helper functions
+    3. player.js    — player state + keyboard input
+    4. enemy.js     — enemy state + AI (needs player, map)
+    5. bullets.js   — projectile + particle arrays (needs player, enemy, map)
+    6. pickups.js   — ammo crates (needs player, bullets for renderWorldDot)
+    7. raycaster.js — ray casting (needs map, player)
+    8. sprites.js   — enemy sprite drawing (needs enemy, player, raycaster utils)
+    9. renderer.js  — assembles the 3D scene (needs all above)
+   10. hud.js       — draws the HUD overlays (needs player, enemy, game state)
+   11. game.js      — main loop + state machine (ties everything together)
+  -->
+
+    <script src="fps/js/config.js"></script>
+    <script src="fps/js/map.js"></script>
+    <script src="fps/js/player.js"></script>
+    <script src="fps/js/enemy.js"></script>
+    <script src="fps/js/bullets.js"></script>
+    <script src="fps/js/pickups.js"></script>
+    <script src="fps/js/raycaster.js"></script>
+    <script src="fps/js/sprites.js"></script>
+    <script src="fps/js/renderer.js"></script>
+    <script src="fps/js/hud.js"></script>
+    <script src="fps/js/game.js"></script>
+  </body>
+</html>

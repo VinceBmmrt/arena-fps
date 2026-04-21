@@ -1,0 +1,25 @@
+/* style.css — minimal page chrome */
+
+*,
+*::before,
+*::after {
+  margin:  0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background:      #000;
+  display:         flex;
+  justify-content: center;
+  align-items:     center;
+  height:          100vh;
+  overflow:        hidden;
+  font-family:     monospace;
+}
+
+canvas {
+  display:         block;
+  image-rendering: pixelated;
+  cursor:          none;    /* hide the OS cursor while playing */
+}
